@@ -30,3 +30,7 @@ Detects local anomalies
 Compares each point with its nearest neighbors
 
 Uses novelty=True to detect new unseen attacks
+
+## Project is live on
+
+https://network-intrusion-detection-gkhipqqzbmjyl44qkwabkg.streamlit.app/
